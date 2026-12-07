@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #dfedec;
+  color: #1f2933;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin: 0 0 20px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.boton {
+  padding: 6px 14px;
+  border: 1px solid #cbd2d9;
+  border-radius: 999px;
+  background: white;
+  color: #1f2933;
+  transition: background 0.15s;
+}
+
+.boton:hover {
+  background: #e4e7eb;
+}
+
+.boton.activo {
+  background: #25a2eb;
+  border-color: #25a2eb;
+  color: white;
+}
+
+.buscador {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.contador {
+  margin: 0 0 16px;
+  color: #52606d;
+}
+
+.productos,
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.nombre {
+  font-weight: 600;
+}
+
+.categoria {
+  font-size: 0.85rem;
+  color: #0a83c8;
+}
+
+.precio {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.agregar {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #208dcc;
+  background: #4caee7;
+  color: white;
+}
+
+.agregar:hover {
+  background: #065685;
+}
+
+.carrito {
+  position: sticky;
+  top: 16px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+.quitar {
+  border: none;
+  background: none;
+  color: #dc2626;
+}
+
+.quitar:hover {
+  text-decoration: underline;
+}
+
+.total {
+  margin: 12px 0 0;
+  text-align: right;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.vacio {
+  color: #0d0d0e;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
